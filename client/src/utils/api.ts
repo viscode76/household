@@ -3,7 +3,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-    baseURL: import.meta.env.BACKEND_URL || 'http://localhost:8000/api',
+    baseURL: import.meta.env.BACKEND_URL || 'https://household-server-tau.vercel.app/api',
     withCredentials: true
 })
 

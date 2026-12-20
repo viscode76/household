@@ -95,6 +95,7 @@ function Household() {
   }
 
   const handleGetCode = async (event: FormEvent<HTMLFormElement>) => {
+    console.log("BACKEND_URL", import.meta.env.BACKEND_URL)
     event.preventDefault()
 
     const trimmedEmail = email.trim()
